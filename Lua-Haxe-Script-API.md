@@ -1,4 +1,4 @@
-A simple little breakdown of what all the functions do and such
+A simple little breakdown of what everything does.
 
 # CALLBACKS
 ### `onVSliceEvent(name:String, values:Object, strumTime:Float)`
