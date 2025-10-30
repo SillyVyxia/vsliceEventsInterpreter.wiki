@@ -1,6 +1,6 @@
 A simple little breakdown of what everything does.
 
-# CALLBACKS
+# Callbacks
 ### `onVSliceEvent(name:String, values:Object, strumTime:Float)`
 Gets called right before event execution.
 ### `onVSliceEventPost(name:String, values:Object, strumTime:Float)`
@@ -10,7 +10,7 @@ Called once an event has been created.
 ### `onVSliceEventPushedUnique(name:String, values:Object)`
 Ditto, but only once per event.
 
-# FUNCTIONS
+# Functions
 ### `charPlayAnim(char:Dynamic, anim:String, ?force:Bool = false)`
 Similar to playAnim, except it waits until a beat has been hit to check if the animation has ended.
 ### `tweenCameraZoom(?zoom:Float = 1, ?duration:Float = 1, ?ease:String = 'linear')`
